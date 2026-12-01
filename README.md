@@ -10,7 +10,7 @@ pigments that are hard to differentiate in the original photograph.
 
 ## Download
 
-⬇️ [**Download StretchPro.exe**](https://github.com/ParrillaDigiarch/stretchpro/releases/latest/download/StretchPro.exe)
+⬇️ [**Download StretchPro.exe**](https://github.com/ParrillaDigiarch/stretchpro/releases/download/v0.1.0/StretchPro.exe)
 
 ## Support
 
