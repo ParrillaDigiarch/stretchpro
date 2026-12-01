@@ -1,5 +1,5 @@
 """
-Core algorithm of "Mean Components Analysis"
+Core algorithm of "Mean Components Analysis".
 """
 
 from __future__ import annotations
