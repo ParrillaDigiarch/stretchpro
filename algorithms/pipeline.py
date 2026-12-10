@@ -1,5 +1,5 @@
 """
-Orchestrates the full StretchPro processing pipeline.
+Full StretchPro processing pipeline.
 """
 
 from __future__ import annotations
@@ -28,7 +28,7 @@ class PipelineResult:
     high_sat_mask: np.ndarray           # mask image, uint8, from white_balanced
     fusion_image: np.ndarray            # optional fusion image, uint8, high_sat | white_balanced - OUTPUT
 
-def run_pipeline(img: np.ndarray, percentile: float = 2.0) -> PipelineResult:
+def run_pipeline(img: np.ndarray, percentile: float = 2.0, algorithm=mca) -> PipelineResult:
     """
     Runs the full StretchPro pipeline on a single image.
 
@@ -39,7 +39,7 @@ def run_pipeline(img: np.ndarray, percentile: float = 2.0) -> PipelineResult:
     Returns:
         PipelineResult with every intermediate step.
     """
-    decorrelated_float, transform_matrix = mca(img)
+    decorrelated_float, transform_matrix = algorithm(img)
 
     decorrelated_uint8 = utils.to_uint8(
         decorrelated_float, method="robust", percentile=percentile
