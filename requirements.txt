@@ -1,0 +1,5 @@
+# This file lists the packages required to run the StretchPro application.
+customtkinter>=5.2.2
+numpy>=1.26
+opencv-python>=4.9
+Pillow>=10.0
